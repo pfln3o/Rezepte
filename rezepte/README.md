@@ -9,6 +9,7 @@ rezepte/
 ├── README.md          ← diese Übersicht
 ├── _vorlage.md        ← Vorlage für neue Rezepte
 ├── hauptgerichte/
+├── salate/
 ├── beilagen/
 └── …                  ← weitere Kategorien bei Bedarf (suppen, desserts, backen …)
 ```
@@ -25,14 +26,28 @@ rezepte/
 |---|---|---|---|
 | [Rinderbraten (Schmorbraten)](hauptgerichte/rinderbraten.md) | 4–6 | ca. 3 h 30 min | mittel |
 | [Gyros mit Tzatziki](hauptgerichte/gyros.md) | 4 | ca. 35 min (plus Marinieren) | einfach |
+| [Bratwurst mit Sauerkraut](hauptgerichte/bratwurst-sauerkraut.md) | 4 | ca. 55 min | einfach |
+| [Fischstäbchen mit Kartoffelbrei](hauptgerichte/fischstaebchen-kartoffelbrei.md) | 4 | ca. 35 min | einfach |
+| [Fleischpflanzerl mit Champignonsoße und Kartoffelbrei](hauptgerichte/fleischpflanzerl-champignonsosse.md) | 4 (ca. 8–10 Stück) | ca. 55 min | einfach |
+| [Blechpizza](hauptgerichte/blechpizza.md) | 1 Blech (4 Personen) | ca. 1 h 40 min | einfach |
+| [Philly Cheesesteak Sandwich](hauptgerichte/philly-cheesesteak.md) | 4 | ca. 35 min (plus Anfrieren) | einfach |
 | [Rindergulasch](hauptgerichte/gulasch.md) | 4–6 | ca. 3 h | einfach |
 | [Tagliatelle mit Lachs-Sahne-Soße](hauptgerichte/tagliatelle-lachs-sahne.md) | 4 | ca. 25 min | einfach |
 | [Tortellini mit Käse-Sahne-Soße und Schinken](hauptgerichte/tortellini-kaese-sahne-schinken.md) | 4 | ca. 25 min | einfach |
+
+### Salate
+
+| Rezept | Portionen | Gesamtzeit | Schwierigkeit |
+|---|---|---|---|
+| [Kartoffelsalat mit Essig und Öl](salate/kartoffelsalat-essig-oel.md) | 4–6 | ca. 40 min (plus Ziehzeit) | einfach |
 
 ### Beilagen
 
 | Rezept | Portionen | Gesamtzeit | Schwierigkeit |
 |---|---|---|---|
+| [Kartoffelbrei](beilagen/kartoffelbrei.md) | 4 | ca. 30 min | einfach |
+| [Kartoffelgratin](beilagen/kartoffelgratin.md) | 4–6 | ca. 1 h 20 min | einfach |
+| [Kohlrabigratin](beilagen/kohlrabigratin.md) | 4 | ca. 55 min | einfach |
 | [Kohlrabi-Pommes aus dem Airfryer](beilagen/kohlrabi-pommes-airfryer.md) | 2–3 | ca. 35 min | einfach |
 | [Semmelknödel](beilagen/semmelknoedel.md) | 4 (ca. 8 Stück) | ca. 1 h | einfach |
 
@@ -64,3 +79,8 @@ rezepte/
 - **Österreichisches Sonntagsessen:** Grießnockerlsuppe, dann Rinderbraten + Semmelknödel, zum Nachtisch Kaiserschmarrn
 - **Griechischer Abend:** Gyros mit Tzatziki, Pommes (oder Kohlrabi-Pommes aus dem Airfryer) oder Reis und Krautsalat
 - **Tiroler Hüttenabend:** Kaspressknödel in Rinderbrühe, danach Kaiserschmarrn
+- **Wirtshausklassiker:** Fleischpflanzerl mit Champignonsoße, Kartoffelbrei und Kartoffelsalat mit Essig und Öl
+- **Fränkische Brotzeit:** Bratwurst mit Sauerkraut und Kartoffelbrei, dazu scharfer Senf
+- **Kinderessen:** Fischstäbchen mit Kartoffelbrei und Rahmspinat
+- **Pizza- und Filmabend:** Blechpizza halb für die Kinder, halb für die Großen, oder Philly Cheesesteak mit Kohlrabi-Pommes aus dem Airfryer
+- **Gratin-Abend:** Kartoffelgratin und Kohlrabigratin zu Rinderbraten oder Kurzgebratenem
