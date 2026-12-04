@@ -166,7 +166,17 @@ def _abschnitt_einrahmen(body, ueberschrift, klasse):
     return muster.sub(lambda m: f'<div class="{klasse}" markdown>\n\n{m.group(1)}{m.group(2).rstrip()}\n\n</div>\n\n', body, count=1)
 
 
-def _passt_zu(meta, page):
+def _titel_von(docs, pfad):
+    """Titel aus dem Frontmatter einer anderen Rezeptdatei (sonst None)."""
+    try:
+        with open(os.path.join(docs, pfad), encoding="utf-8") as f:
+            m = re.match(r"---\s*\n(.*?)\n---", f.read(), re.S)
+        return (yaml.safe_load(m.group(1)) or {}).get("titel") if m else None
+    except (OSError, yaml.YAMLError):
+        return None
+
+
+def _passt_zu(meta, page, docs):
     eintraege = meta.get("passt_zu") or []
     if not eintraege:
         return ""
@@ -176,7 +186,7 @@ def _passt_zu(meta, page):
         e = str(e)
         if e.endswith(".md"):
             ziel = posixpath.relpath(e, basis or ".")
-            name = os.path.splitext(os.path.basename(e))[0].replace("-", " ").capitalize()
+            name = _titel_von(docs, e) or os.path.splitext(os.path.basename(e))[0].replace("-", " ").capitalize()
             teile.append(f"[{name}]({ziel})")
         else:
             teile.append(e)
@@ -211,7 +221,7 @@ def _rezeptseite(markdown, page, config):
     md = _titelbild(md, page, config)
     md = _abschnitt_einrahmen(md, "Zutaten", "zutaten")
     md = _abschnitt_einrahmen(md, "Zubereitung", "schritte")
-    return md + _passt_zu(meta, page)
+    return md + _passt_zu(meta, page, config["docs_dir"])
 
 
 def on_page_markdown(markdown, page, config, files):
