@@ -31,6 +31,7 @@ rezepte/
 | [Fleischpflanzerl mit Champignonsoße und Kartoffelbrei](hauptgerichte/fleischpflanzerl-champignonsosse.md) | 4 (ca. 8–10 Stück) | ca. 55 min | einfach |
 | [Blechpizza](hauptgerichte/blechpizza.md) | 1 Blech (4 Personen) | ca. 1 h 40 min | einfach |
 | [Philly Cheesesteak Sandwich](hauptgerichte/philly-cheesesteak.md) | 4 | ca. 35 min (plus Anfrieren) | einfach |
+| [Ribeye-Steak (Entrecôte) mit Champignons und gebratenen Zwiebeln](hauptgerichte/ribeye-steak.md) | 4 | ca. 35 min (plus Temperieren) | mittel |
 | [Rindergulasch](hauptgerichte/gulasch.md) | 4–6 | ca. 3 h | einfach |
 | [Tagliatelle mit Lachs-Sahne-Soße](hauptgerichte/tagliatelle-lachs-sahne.md) | 4 | ca. 25 min | einfach |
 | [Tortellini mit Käse-Sahne-Soße und Schinken](hauptgerichte/tortellini-kaese-sahne-schinken.md) | 4 | ca. 25 min | einfach |
@@ -49,6 +50,8 @@ rezepte/
 | [Kartoffelgratin](beilagen/kartoffelgratin.md) | 4–6 | ca. 1 h 20 min | einfach |
 | [Kohlrabigratin](beilagen/kohlrabigratin.md) | 4 | ca. 55 min | einfach |
 | [Kohlrabi-Pommes aus dem Airfryer](beilagen/kohlrabi-pommes-airfryer.md) | 2–3 | ca. 35 min | einfach |
+| [Pommes frites (selbst gemacht)](beilagen/pommes.md) | 4 | ca. 40 min (plus Wässern) | einfach |
+| [Grüne Bohnen im Speckmantel](beilagen/speckbohnen.md) | 4 (ca. 8 Bündel) | ca. 35 min | einfach |
 | [Semmelknödel](beilagen/semmelknoedel.md) | 4 (ca. 8 Stück) | ca. 1 h | einfach |
 
 ### Suppen
@@ -83,4 +86,5 @@ rezepte/
 - **Fränkische Brotzeit:** Bratwurst mit Sauerkraut und Kartoffelbrei, dazu scharfer Senf
 - **Kinderessen:** Fischstäbchen mit Kartoffelbrei und Rahmspinat
 - **Pizza- und Filmabend:** Blechpizza halb für die Kinder, halb für die Großen, oder Philly Cheesesteak mit Kohlrabi-Pommes aus dem Airfryer
+- **Steakabend:** Ribeye-Steak mit Champignons und gebratenen Zwiebeln, Pommes frites und grüne Bohnen im Speckmantel, dazu Kräuterbutter
 - **Gratin-Abend:** Kartoffelgratin und Kohlrabigratin zu Rinderbraten oder Kurzgebratenem
