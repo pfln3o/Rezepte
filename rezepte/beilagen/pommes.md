@@ -8,7 +8,7 @@ gesamt: ca. 40 min (plus Wässern)
 schwierigkeit: einfach
 tags: [kartoffeln, pommes, airfryer, fritteuse, ofen, vegetarisch, vegan]
 quelle: klassisch
-passt_zu: [hauptgerichte/ribeye-steak.md, hauptgerichte/philly-cheesesteak.md, hauptgerichte/gyros.md, saucen/currywurst-sosse.md]
+passt_zu: [hauptgerichte/schnitzel-pommes.md, hauptgerichte/ribeye-steak.md, hauptgerichte/philly-cheesesteak.md, hauptgerichte/gyros.md, saucen/currywurst-sosse.md]
 ---
 
 # Pommes frites (selbst gemacht)
