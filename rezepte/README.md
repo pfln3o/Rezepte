@@ -33,6 +33,11 @@ rezepte/
 | [Philly Cheesesteak Sandwich](hauptgerichte/philly-cheesesteak.md) | 4 | ca. 35 min (plus Anfrieren) | einfach |
 | [Ribeye-Steak (Entrecôte) mit Champignons und gebratenen Zwiebeln](hauptgerichte/ribeye-steak.md) | 4 | ca. 35 min (plus Temperieren) | mittel |
 | [Rindergulasch](hauptgerichte/gulasch.md) | 4–6 | ca. 3 h | einfach |
+| [Schnitzel (Wiener Art) mit Pommes](hauptgerichte/schnitzel-pommes.md) | 4 | ca. 35 min (plus Pommes) | einfach |
+| [Spaghetti Bolognese](hauptgerichte/spaghetti-bolognese.md) | 4 | ca. 1 h 50 min | einfach |
+| [Gemüselasagne](hauptgerichte/gemueselasagne.md) | 4–6 | ca. 1 h 30 min | mittel |
+| [Zucchini-Lasagne (ohne Nudeln)](hauptgerichte/zucchini-lasagne.md) | 4 | ca. 1 h 40 min | mittel |
+| [Chili con Carne](hauptgerichte/chili-con-carne.md) | 4–6 | ca. 1 h 35 min | einfach |
 | [Tagliatelle mit Lachs-Sahne-Soße](hauptgerichte/tagliatelle-lachs-sahne.md) | 4 | ca. 25 min | einfach |
 | [Tortellini mit Käse-Sahne-Soße und Schinken](hauptgerichte/tortellini-kaese-sahne-schinken.md) | 4 | ca. 25 min | einfach |
 
@@ -87,4 +92,7 @@ rezepte/
 - **Kinderessen:** Fischstäbchen mit Kartoffelbrei und Rahmspinat
 - **Pizza- und Filmabend:** Blechpizza halb für die Kinder, halb für die Großen, oder Philly Cheesesteak mit Kohlrabi-Pommes aus dem Airfryer
 - **Steakabend:** Ribeye-Steak mit Champignons und gebratenen Zwiebeln, Pommes frites und grüne Bohnen im Speckmantel, dazu Kräuterbutter
+- **Schnitzeltag:** Schnitzel (Wiener Art) mit Pommes frites, Zitrone und Preiselbeeren, oder mit Kartoffelsalat mit Essig und Öl
+- **Italienische Woche:** Spaghetti Bolognese (doppelte Menge Soße kochen), Gemüselasagne, Zucchini-Lasagne für die leichte Variante
+- **Chili-Abend:** Chili con Carne mit saurer Sahne, Käse und Tortilla-Chips oder Reis, gut für Gäste und zum Vorkochen
 - **Gratin-Abend:** Kartoffelgratin und Kohlrabigratin zu Rinderbraten oder Kurzgebratenem
