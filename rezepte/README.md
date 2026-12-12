@@ -38,6 +38,7 @@ rezepte/
 | [Gemüselasagne](hauptgerichte/gemueselasagne.md) | 4–6 | ca. 1 h 30 min | mittel |
 | [Zucchini-Lasagne (ohne Nudeln)](hauptgerichte/zucchini-lasagne.md) | 4 | ca. 1 h 40 min | mittel |
 | [Chili con Carne](hauptgerichte/chili-con-carne.md) | 4–6 | ca. 1 h 35 min | einfach |
+| [Reiberdatschi (Kartoffelpuffer) mit Apfelmus](hauptgerichte/reiberdatschi.md) | 4 (ca. 12–16 Stück) | ca. 50 min | einfach |
 | [Tagliatelle mit Lachs-Sahne-Soße](hauptgerichte/tagliatelle-lachs-sahne.md) | 4 | ca. 25 min | einfach |
 | [Tortellini mit Käse-Sahne-Soße und Schinken](hauptgerichte/tortellini-kaese-sahne-schinken.md) | 4 | ca. 25 min | einfach |
 
@@ -96,3 +97,4 @@ rezepte/
 - **Italienische Woche:** Spaghetti Bolognese (doppelte Menge Soße kochen), Gemüselasagne, Zucchini-Lasagne für die leichte Variante
 - **Chili-Abend:** Chili con Carne mit saurer Sahne, Käse und Tortilla-Chips oder Reis, gut für Gäste und zum Vorkochen
 - **Gratin-Abend:** Kartoffelgratin und Kohlrabigratin zu Rinderbraten oder Kurzgebratenem
+- **Freitagsessen auf Bayerisch:** Reiberdatschi mit Apfelmus, für die Herzhaften dazu Sauerkraut oder Kartoffelsalat mit Essig und Öl
