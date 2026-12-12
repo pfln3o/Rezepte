@@ -65,6 +65,7 @@ rezepte/
 |---|---|---|---|
 | [Grießnockerlsuppe](suppen/griessnockerlsuppe.md) | 4 (ca. 12 Nockerl) | ca. 55 min | einfach |
 | [Kaspressknödel](suppen/kaspressknoedel.md) | 4 (ca. 8 Knödel) | ca. 40 min | einfach |
+| [Pfannkuchensuppe (Flädlesuppe)](suppen/pfannkuchensuppe.md) | 4 | ca. 50 min | einfach |
 
 ### Soßen
 
@@ -95,4 +96,5 @@ rezepte/
 - **Schnitzeltag:** Schnitzel (Wiener Art) mit Pommes frites, Zitrone und Preiselbeeren, oder mit Kartoffelsalat mit Essig und Öl
 - **Italienische Woche:** Spaghetti Bolognese (doppelte Menge Soße kochen), Gemüselasagne, Zucchini-Lasagne für die leichte Variante
 - **Chili-Abend:** Chili con Carne mit saurer Sahne, Käse und Tortilla-Chips oder Reis, gut für Gäste und zum Vorkochen
+- **Pfannkuchentag:** Pfannkuchensuppe als Vorspeise, danach süße Pfannkuchen mit Apfelmus oder Zimt und Zucker (Teig ohne Zucker in doppelter Menge anrühren, die süßen werden ja ohnehin bestreut)
 - **Gratin-Abend:** Kartoffelgratin und Kohlrabigratin zu Rinderbraten oder Kurzgebratenem

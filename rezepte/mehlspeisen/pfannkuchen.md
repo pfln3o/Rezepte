@@ -9,7 +9,7 @@ gesamt: ca. 1 h
 schwierigkeit: einfach
 tags: [süß, herzhaft, eier, klassisch, vegetarisch]
 quelle: klassisch
-passt_zu: [Apfelmus, Marmelade, Zimt und Zucker, Nutella, frisches Obst]
+passt_zu: [Apfelmus, Marmelade, Zimt und Zucker, Nutella, frisches Obst, suppen/pfannkuchensuppe.md]
 ---
 
 # Pfannkuchen
@@ -48,7 +48,7 @@ Dünne, goldgelbe Pfannkuchen (Eierkuchen) aus einfachem Rührteig. Süß mit Ap
 - **Mit Sprudel:** 100 ml Milch durch Mineralwasser mit Kohlensäure ersetzen, das macht den Teig leichter.
 - **Apfelpfannkuchen:** 2 Äpfel in dünne Spalten schneiden, in der Pfanne kurz anbraten, Teig darübergießen und wie oben backen.
 - **Herzhaft:** Zucker weglassen, eine Handvoll gehackte Kräuter in den Teig geben und mit Käse, Schinken oder Spinat füllen.
-- **Flädle:** Herzhafte Pfannkuchen aufrollen, in feine Streifen schneiden und als Einlage in heißer Rinderbrühe servieren.
+- **Flädle:** Herzhafte Pfannkuchen aufrollen, in feine Streifen schneiden und als Einlage in heißer Rinderbrühe servieren. Das ganze Rezept steht bei der [Pfannkuchensuppe](../suppen/pfannkuchensuppe.md).
 
 ## Notizen
 
