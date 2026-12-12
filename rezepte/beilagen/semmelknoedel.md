@@ -9,7 +9,7 @@ gesamt: 1 h
 schwierigkeit: einfach
 tags: [knödel, bayerisch, klassisch, vegetarisch]
 quelle: klassisch
-passt_zu: [hauptgerichte/rinderbraten.md, Schweinebraten, Pilzrahmsoße]
+passt_zu: [hauptgerichte/rinderbraten.md, hauptgerichte/schweinebraten.md, hauptgerichte/gaensekeulen.md, hauptgerichte/entenbrust.md, hauptgerichte/gulasch.md, saucen/bratensosse.md, Pilzrahmsoße]
 ---
 
 # Semmelknödel

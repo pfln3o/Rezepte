@@ -8,7 +8,7 @@ gesamt: 30 min
 schwierigkeit: mittel
 tags: [süß, österreichisch, eier, klassisch, vegetarisch]
 quelle: klassisch
-passt_zu: [Zwetschgenröster, Apfelmus, Preiselbeeren, Vanillesoße]
+passt_zu: [Zwetschgenröster, Apfelmus, Preiselbeeren, saucen/vanillesosse.md]
 ---
 
 # Kaiserschmarrn

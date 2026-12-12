@@ -8,7 +8,7 @@ gesamt: ca. 35 min (plus Marinierzeit)
 schwierigkeit: einfach
 tags: [schwein, griechisch, pfanne, tzatziki, knoblauch]
 quelle: klassisch
-passt_zu: [Pommes, Reis, Fladenbrot, Krautsalat, Tomaten und Zwiebeln]
+passt_zu: [Pommes, Reis, Fladenbrot, salate/krautsalat.md, Tomaten und Zwiebeln]
 ---
 
 # Gyros mit Tzatziki
