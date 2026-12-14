@@ -42,6 +42,7 @@ rezepte/
 | [Gemüselasagne](hauptgerichte/gemueselasagne.md) | 4–6 | ca. 1 h 30 min | mittel |
 | [Zucchini-Lasagne (ohne Nudeln)](hauptgerichte/zucchini-lasagne.md) | 4 | ca. 1 h 40 min | mittel |
 | [Chili con Carne](hauptgerichte/chili-con-carne.md) | 4–6 | ca. 1 h 35 min | einfach |
+| [Reiberdatschi (Kartoffelpuffer) mit Apfelmus](hauptgerichte/reiberdatschi.md) | 4 (ca. 12–16 Stück) | ca. 50 min | einfach |
 | [Tagliatelle mit Lachs-Sahne-Soße](hauptgerichte/tagliatelle-lachs-sahne.md) | 4 | ca. 25 min | einfach |
 | [Tortellini mit Käse-Sahne-Soße und Schinken](hauptgerichte/tortellini-kaese-sahne-schinken.md) | 4 | ca. 25 min | einfach |
 
@@ -71,6 +72,7 @@ rezepte/
 |---|---|---|---|
 | [Grießnockerlsuppe](suppen/griessnockerlsuppe.md) | 4 (ca. 12 Nockerl) | ca. 55 min | einfach |
 | [Kaspressknödel](suppen/kaspressknoedel.md) | 4 (ca. 8 Knödel) | ca. 40 min | einfach |
+| [Pfannkuchensuppe (Flädlesuppe)](suppen/pfannkuchensuppe.md) | 4 | ca. 50 min | einfach |
 
 ### Soßen
 
@@ -104,7 +106,9 @@ rezepte/
 - **Schnitzeltag:** Schnitzel (Wiener Art) mit Pommes frites, Zitrone und Preiselbeeren, oder mit Kartoffelsalat mit Essig und Öl
 - **Italienische Woche:** Spaghetti Bolognese (doppelte Menge Soße kochen), Gemüselasagne, Zucchini-Lasagne für die leichte Variante
 - **Chili-Abend:** Chili con Carne mit saurer Sahne, Käse und Tortilla-Chips oder Reis, gut für Gäste und zum Vorkochen
+- **Pfannkuchentag:** Pfannkuchensuppe als Vorspeise, danach süße Pfannkuchen mit Apfelmus oder Zimt und Zucker (Teig ohne Zucker in doppelter Menge anrühren, die süßen werden ja ohnehin bestreut)
 - **Gratin-Abend:** Kartoffelgratin und Kohlrabigratin zu Rinderbraten oder Kurzgebratenem
 - **Bayerischer Sonntag:** Schweinebraten mit Kruste, Semmelknödel und Bayerischer Krautsalat, zum Nachtisch Dampfnudeln mit Vanillesoße
 - **Weihnachtsessen:** Gänsekeulen (oder für kleine Runde Entenbrust) mit Blaukraut und Semmelknödeln; Blaukraut und Bratensoße am Vortag kochen
 - **Allgäuer Abend:** Kässpatzn mit Röstzwiebeln und grüner Salat oder Krautsalat
+- **Freitagsessen auf Bayerisch:** Reiberdatschi mit Apfelmus, für die Herzhaften dazu Sauerkraut oder Kartoffelsalat mit Essig und Öl
