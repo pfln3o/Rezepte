@@ -8,7 +8,7 @@ gesamt: ca. 30 min
 schwierigkeit: einfach
 tags: [kartoffeln, püree, klassisch, vegetarisch]
 quelle: klassisch
-passt_zu: [hauptgerichte/fischstaebchen-kartoffelbrei.md, hauptgerichte/fleischpflanzerl-champignonsosse.md, hauptgerichte/bratwurst-sauerkraut.md]
+passt_zu: [hauptgerichte/fischstaebchen-kartoffelbrei.md, hauptgerichte/fleischpflanzerl-champignonsosse.md, hauptgerichte/bratwurst-sauerkraut.md, saucen/bratensosse.md]
 ---
 
 # Kartoffelbrei

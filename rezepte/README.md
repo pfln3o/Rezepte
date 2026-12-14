@@ -25,6 +25,10 @@ rezepte/
 | Rezept | Portionen | Gesamtzeit | Schwierigkeit |
 |---|---|---|---|
 | [Rinderbraten (Schmorbraten)](hauptgerichte/rinderbraten.md) | 4–6 | ca. 3 h 30 min | mittel |
+| [Schweinebraten mit Kruste](hauptgerichte/schweinebraten.md) | 6 | ca. 2 h 50 min | mittel |
+| [Gänsekeulen mit Blaukraut und Knödeln](hauptgerichte/gaensekeulen.md) | 4 | ca. 2 h 50 min | mittel |
+| [Entenbrust mit Blaukraut und Knödeln](hauptgerichte/entenbrust.md) | 4 | ca. 45 min (plus Blaukraut und Knödel) | mittel |
+| [Kässpatzn mit Röstzwiebeln](hauptgerichte/kaesspatzn.md) | 4 | ca. 50 min | einfach |
 | [Gyros mit Tzatziki](hauptgerichte/gyros.md) | 4 | ca. 35 min (plus Marinieren) | einfach |
 | [Bratwurst mit Sauerkraut](hauptgerichte/bratwurst-sauerkraut.md) | 4 | ca. 55 min | einfach |
 | [Fischstäbchen mit Kartoffelbrei](hauptgerichte/fischstaebchen-kartoffelbrei.md) | 4 | ca. 35 min | einfach |
@@ -47,11 +51,13 @@ rezepte/
 | Rezept | Portionen | Gesamtzeit | Schwierigkeit |
 |---|---|---|---|
 | [Kartoffelsalat mit Essig und Öl](salate/kartoffelsalat-essig-oel.md) | 4–6 | ca. 40 min (plus Ziehzeit) | einfach |
+| [Bayerischer Krautsalat](salate/krautsalat.md) | 4–6 | ca. 25 min (plus Ziehzeit) | einfach |
 
 ### Beilagen
 
 | Rezept | Portionen | Gesamtzeit | Schwierigkeit |
 |---|---|---|---|
+| [Blaukraut (Rotkohl)](beilagen/blaukraut.md) | 4–6 | ca. 1 h 20 min | einfach |
 | [Kartoffelbrei](beilagen/kartoffelbrei.md) | 4 | ca. 30 min | einfach |
 | [Kartoffelgratin](beilagen/kartoffelgratin.md) | 4–6 | ca. 1 h 20 min | einfach |
 | [Kohlrabigratin](beilagen/kohlrabigratin.md) | 4 | ca. 55 min | einfach |
@@ -73,18 +79,21 @@ rezepte/
 | Rezept | Portionen | Gesamtzeit | Schwierigkeit |
 |---|---|---|---|
 | [Currywurst-Soße](saucen/currywurst-sosse.md) | ca. 500 ml | ca. 15 min | einfach |
+| [Bratensoße (Grundrezept)](saucen/bratensosse.md) | ca. 1 l | ca. 2 h 50 min | einfach |
+| [Vanillesoße](saucen/vanillesosse.md) | ca. 600 ml | ca. 20 min | einfach |
 
 ### Mehlspeisen
 
 | Rezept | Portionen | Gesamtzeit | Schwierigkeit |
 |---|---|---|---|
 | [Kaiserschmarrn](mehlspeisen/kaiserschmarrn.md) | 2–3 (Hauptgericht) | ca. 30 min | mittel |
+| [Dampfnudeln mit Vanillesoße](mehlspeisen/dampfnudeln.md) | 4 (ca. 8 Stück) | ca. 2 h 20 min | mittel |
 | [Pfannkuchen](mehlspeisen/pfannkuchen.md) | 4 (ca. 8 Stück) | ca. 1 h | einfach |
 | [Waffeln aus dem Optigrill](mehlspeisen/waffeln-optigrill.md) | 4–6 (ca. 10–12 Waffeln) | ca. 1 h 15 min | einfach |
 
 ## Menüvorschläge
 
-- **Sonntagsbraten:** Rinderbraten + Semmelknödel (+ Rotkohl)
+- **Sonntagsbraten:** Rinderbraten + Semmelknödel + Blaukraut, Bratensoße vom Vorrat
 - **Deftiger Eintopftag:** Rindergulasch + Semmelknödel oder Spätzle
 - **Österreichisches Sonntagsessen:** Grießnockerlsuppe, dann Rinderbraten + Semmelknödel, zum Nachtisch Kaiserschmarrn
 - **Griechischer Abend:** Gyros mit Tzatziki, Pommes (oder Kohlrabi-Pommes aus dem Airfryer) oder Reis und Krautsalat
@@ -99,4 +108,7 @@ rezepte/
 - **Chili-Abend:** Chili con Carne mit saurer Sahne, Käse und Tortilla-Chips oder Reis, gut für Gäste und zum Vorkochen
 - **Pfannkuchentag:** Pfannkuchensuppe als Vorspeise, danach süße Pfannkuchen mit Apfelmus oder Zimt und Zucker (Teig ohne Zucker in doppelter Menge anrühren, die süßen werden ja ohnehin bestreut)
 - **Gratin-Abend:** Kartoffelgratin und Kohlrabigratin zu Rinderbraten oder Kurzgebratenem
+- **Bayerischer Sonntag:** Schweinebraten mit Kruste, Semmelknödel und Bayerischer Krautsalat, zum Nachtisch Dampfnudeln mit Vanillesoße
+- **Weihnachtsessen:** Gänsekeulen (oder für kleine Runde Entenbrust) mit Blaukraut und Semmelknödeln; Blaukraut und Bratensoße am Vortag kochen
+- **Allgäuer Abend:** Kässpatzn mit Röstzwiebeln und grüner Salat oder Krautsalat
 - **Freitagsessen auf Bayerisch:** Reiberdatschi mit Apfelmus, für die Herzhaften dazu Sauerkraut oder Kartoffelsalat mit Essig und Öl
