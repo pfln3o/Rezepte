@@ -1,0 +1,38 @@
+name: Rezept vorschlagen
+description: Ein Gericht nennen, das in die Sammlung soll. Das Rezept wird dann für dich angelegt.
+title: "Vorschlag: "
+labels: ["vorschlag"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Du musst kein ganzes Rezept abtippen. Nenn einfach das Gericht, gern mit Link oder ein paar Wünschen.
+        Das Rezept wird dann ausgearbeitet und erscheint nach der Freigabe auf der Website.
+
+  - type: input
+    id: gericht
+    attributes:
+      label: Welches Gericht?
+      placeholder: z. B. Kartoffelsuppe mit Würstchen
+    validations:
+      required: true
+
+  - type: input
+    id: link
+    attributes:
+      label: Link zu einem Rezept (optional)
+      description: Wenn du schon ein Rezept im Netz kennst, das genau so sein soll.
+      placeholder: https://www.chefkoch.de/rezepte/…
+
+  - type: textarea
+    id: wuensche
+    attributes:
+      label: Wünsche oder Hinweise (optional)
+      description: Wie es bei euch gemacht wird, für wie viele Personen, Airfryer, ohne Pilze …
+      placeholder: Wie bei Oma, mit Majoran und Speck. Für 4 Personen.
+
+  - type: textarea
+    id: foto
+    attributes:
+      label: Foto oder Screenshot (optional)
+      description: Ein Foto vom Gericht oder ein Screenshot vom Rezept einfach hier hineinziehen.
